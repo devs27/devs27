@@ -148,37 +148,6 @@ Technology for Social Impact
 </p>
 
 ---
-<!-- ==================== PROJECT PORTFOLIO ==================== -->
-
-## Complete Project Portfolio
-
-A collection of engineering projects, technical explorations and collaborative development work.
-
-### Projects on My GitHub
-
-| Project | Repository |
-|:---|:---:|
-| MED ECHO | [Explore Project](https://github.com/devs27/MED_ECHO) |
-| PixelProof AI | [Explore Project](https://github.com/devs27/PixelProof-AI) |
-| MulberryCare AI | [Explore Project](https://github.com/devs27/Mulberry_AI) |
-| Cypher Ghost Key | [Explore Project](https://github.com/devs27/Cypher_Ghost_Key) |
-| ALeX | [Explore Project](https://github.com/devs27/ALeX) |
-| GhostSense | [Explore Project](https://github.com/devs27/GhostSense) |
-| DueSync | [Explore Project](https://github.com/devs27/DueSync) |
-
-### Collaborative Projects
-
-| Project | Repository |
-|:---|:---:|
-| VeriSight | [Explore Project](https://github.com/mukeshmuralikrishnan-jpg/VeriSight-) |
-| Pravaah | [Explore Project](https://github.com/RamavarshiniN/pravaah) |
-| Swiggy ZoneBreakers | [Explore Project](https://github.com/sreenand-tm/swiggy_ZoneBreakers) |
-| SentryX | [Explore Project](https://github.com/Ganath-Avinash/SentryX_EMB_IITM) |
-
-> Engineering is not limited to writing code. It is about understanding problems, designing systems and transforming ideas into meaningful solutions.
-
----
-
 <!-- ==================== TECHNICAL INTERESTS ==================== -->
 
 ## Beyond the Code
