@@ -306,33 +306,15 @@ A collection of engineering projects, technical explorations and collaborative d
 
 <!-- ==================== CONTRIBUTION GRAPH ==================== -->
 
-## Contribution Activity
+## Contribution Graph
 
-<div align="center">
+<p>
+  <img src="https://streak-stats.demolab.com?user=devs27&theme=dark&hide_border=true" width="450"/>
+</p>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=devs27&bg_color=0D1117&color=22D3EE&line=14B8A6&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution graph"/>
-
-</div>
-
-<!--
-Uncomment the section below after successfully running
-the contribution snake GitHub Actions workflow.
-
-## Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devs27/devs27/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devs27/devs27/output/github-contribution-grid-snake.svg"/>
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/devs27/devs27/output/github-contribution-grid-snake.svg"/>
-</picture>
-
-</div>
--->
-
----
-
+<p>
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+</p>
 <!-- ==================== CURRENT FOCUS ==================== -->
 
 ## Currently Exploring
