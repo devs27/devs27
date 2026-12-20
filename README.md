@@ -271,19 +271,10 @@ Technology for Social Impact
 
 </div>
 
----
-
-<!-- ==================== CONTRIBUTION GRAPH ==================== -->
-
-## Contribution Graph
-
-<p>
-  <img src="https://streak-stats.demolab.com?user=devs27&theme=dark&hide_border=true" width="450"/>
-</p>
-
 <p>
   <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
 </p>
+---
 <!-- ==================== CURRENT FOCUS ==================== -->
 
 ## Currently Exploring
