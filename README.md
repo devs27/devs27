@@ -1,104 +1,75 @@
-
-<!-- ==================== HERO SECTION ==================== -->
+<!-- ==================== HERO ==================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0F766E,100:22D3EE&height=200&section=header&text=Deva%20Dharshini%20P&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0E0E0E,100:0E0E0E&height=220&section=header&text=Deva%20Dharshini%20P&fontSize=50&fontColor=C08457&animation=fadeIn&fontAlignY=38&desc=Engineer%20%C2%B7%20AI%20%C2%B7%20Hardware&descAlignY=60&descAlign=50"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=14B8A6&center=true&vCenter=true&width=850&lines=Computer+%26+Communication+Engineering;Artificial+Intelligence+%26+Machine+Learning;Hardware-Software+Integration;Building+Intelligent+Systems;Engineering+Ideas+into+Reality" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=C08457&center=true&vCenter=true&width=850&lines=Computer+%26+Communication+Engineering;Artificial+Intelligence+%26+Machine+Learning;Hardware-Software+Integration;Building+Intelligent+Systems;Engineering+Ideas+into+Reality" alt="Typing animation"/>
 </a>
-
-### Amrita Vishwa Vidyapeetham
-
-*Where circuits meet code and ideas become reality.*
 
 <br/>
 
-<a href="https://github.com/devs27">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/deva-dharshini-p/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:ppdevadharshini@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<a href="https://github.com/devs27"><img src="https://img.shields.io/badge/GitHub-devs27-111111?style=for-the-badge&logo=github&logoColor=white&labelColor=111111&color=C08457"/></a>
+<a href="https://www.linkedin.com/in/deva-dharshini-p/"><img src="https://img.shields.io/badge/LinkedIn-Connect-111111?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111111&color=C08457"/></a>
+<a href="mailto:ppdevadharshini@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-111111?style=for-the-badge&logo=gmail&logoColor=white&labelColor=111111&color=C08457"/></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=devs27&label=Profile%20Views&color=0d9488&style=flat-square"/>
+<img src="https://komarev.com/ghpvc/?username=devs27&label=Profile%20Views&color=C08457&style=flat-square"/>
 
 </div>
 
 ---
 
-<!-- ==================== ABOUT ==================== -->
+## `~ $ whoami`
 
-## About Me
+```bash
+$ whoami
+deva.dharshini
+$ cat role.txt
+Computer & Communication Engineering @ Amrita Vishwa Vidyapeetham
+$ cat focus.txt
+AI · Machine Learning · Hardware-Software Integration
+$ ./status --now
+▸ exploring applied AI  ▸ building intelligent hardware  ▸ shipping at hackathons
+```
 
-I am a Computer and Communication Engineering undergraduate at **Amrita Vishwa Vidyapeetham**, passionate about Artificial Intelligence, Machine Learning and Hardware–Software Integration.
-
-My interests lie at the intersection of intelligent software and physical systems. I enjoy exploring emerging technologies, experimenting with AI tools and developing practical solutions that address real-world challenges.
-
-I actively participate in hackathons, innovation challenges and collaborative engineering projects, continuously expanding my technical knowledge through hands-on development.
-
-- Exploring applied AI and data-driven problem solving.
-- Interested in intelligent hardware and software integration.
-- Building practical, interdisciplinary engineering solutions.
-- Passionate about emerging technologies and innovation.
-- Open to meaningful technical collaborations.
+I work where intelligent software meets physical systems. I like taking emerging tech out of papers and into working prototypes, and I'm happiest when an idea survives contact with real hardware.
 
 ---
 
-<!-- ==================== ENGINEERING FOCUS ==================== -->
-
-## Engineering Focus
+## `// focus`
 
 <table>
 <tr>
 <td align="center" width="33%">
 
-### Intelligence
-
-<img src="https://skillicons.dev/icons?i=py&theme=dark" width="55"/>
+### 🧠 Intelligence
 
 Artificial Intelligence
-
 Machine Learning
-
 Data-driven Applications
-
 Intelligent Decision Making
 
 </td>
 <td align="center" width="33%">
 
-### Integration
-
-<img src="https://skillicons.dev/icons?i=arduino&theme=dark" width="55"/>
+### ⚡ Integration
 
 Hardware–Software Integration
-
 Embedded Systems
-
 Internet of Things
-
 Intelligent Automation
 
 </td>
 <td align="center" width="33%">
 
-### Innovation
-
-<img src="https://skillicons.dev/icons?i=github&theme=dark" width="55"/>
+### 🛠 Innovation
 
 Software Development
-
 Engineering Prototypes
-
 Real-world Problem Solving
-
 Technology for Social Impact
 
 </td>
@@ -107,124 +78,95 @@ Technology for Social Impact
 
 ---
 
-<!-- ==================== TECH STACK ==================== -->
+## `// toolkit`
 
-## Technical Toolkit
-
-### Programming & Web Development
-
-<p>
+**Languages & Web**
 <img src="https://skillicons.dev/icons?i=py,js,html,css&theme=dark"/>
-</p>
 
-### Artificial Intelligence & Machine Learning
+**AI / ML**
+<img src="https://img.shields.io/badge/Scikit--Learn-111111?style=for-the-badge&logo=scikitlearn&logoColor=C08457&labelColor=111111&color=C08457"/>
+<img src="https://img.shields.io/badge/NumPy-111111?style=for-the-badge&logo=numpy&logoColor=C08457&labelColor=111111&color=C08457"/>
+<img src="https://img.shields.io/badge/Google_Gemini-111111?style=for-the-badge&logo=googlegemini&logoColor=C08457&labelColor=111111&color=C08457"/>
+<img src="https://img.shields.io/badge/RAG-111111?style=for-the-badge&labelColor=111111&color=C08457"/>
 
-<p>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white"/>
-<img src="https://img.shields.io/badge/RAG-0D9488?style=for-the-badge"/>
-</p>
+**Backend, Databases & Deployment**
+<img src="https://skillicons.dev/icons?i=fastapi,sqlite,git,github,vscode,vercel&theme=dark"/>
 
-### Backend & Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,sqlite&theme=dark"/>
-</p>
-
-### Development & Deployment
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark"/>
-</p>
-
-### Hardware & Intelligent Systems — Areas of Interest
-
-<p>
-<img src="https://img.shields.io/badge/Embedded_Systems-0D9488?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/IoT-0891B2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Hardware_Interfacing-334155?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Intelligent_Automation-0F766E?style=for-the-badge"/>
-</p>
+**Hardware**
+<img src="https://img.shields.io/badge/Embedded_Systems-111111?style=for-the-badge&labelColor=111111&color=C08457"/>
+<img src="https://img.shields.io/badge/IoT-111111?style=for-the-badge&labelColor=111111&color=C08457"/>
+<img src="https://img.shields.io/badge/Hardware_Interfacing-111111?style=for-the-badge&labelColor=111111&color=C08457"/>
+<img src="https://img.shields.io/badge/Intelligent_Automation-111111?style=for-the-badge&labelColor=111111&color=C08457"/>
 
 ---
-<!-- ==================== TECHNICAL INTERESTS ==================== -->
 
-## Beyond the Code
+## `// achievements`
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/🏆_Hackathons-Participant-111111?style=for-the-badge&labelColor=111111&color=C08457"/>
+<img src="https://img.shields.io/badge/💡_Innovation_Challenges-Contributor-111111?style=for-the-badge&labelColor=111111&color=C08457"/>
+<img src="https://img.shields.io/badge/🎓_Certifications-Add_yours-111111?style=for-the-badge&labelColor=111111&color=C08457"/>
+
+</div>
+
+---
+
+## `// projects`
+
+<div align="center">
+
+| 01 · Project Name | 02 · Project Name | 03 · Project Name |
+|:---:|:---:|:---:|
+| One-line summary of the problem and what you built. | One-line summary of the problem and what you built. | One-line summary of the problem and what you built. |
+| `Python` `FastAPI` `ML` | `React` `IoT` `Embedded` | `AI` `RAG` `Vercel` |
+| [View repo →](https://github.com/devs27) | [View repo →](https://github.com/devs27) | [View repo →](https://github.com/devs27) |
+
+</div>
+
+---
+
+## `// interests`
 
 <details>
-<summary><b>Artificial Intelligence & Machine Learning</b></summary>
+<summary><b>◆ Artificial Intelligence & Machine Learning</b></summary>
 
 <br/>
 
-- Applied Artificial Intelligence
-- Machine Learning Algorithms
-- Predictive Modelling
-- Classification Techniques
-- Data Preprocessing
-- Feature Extraction
-- Model Evaluation
-- Generative AI Applications
-- Retrieval-Augmented Generation
+Applied AI · Machine Learning Algorithms · Predictive Modelling · Classification · Data Preprocessing · Feature Extraction · Model Evaluation · Generative AI · Retrieval-Augmented Generation
 
 </details>
 
-<br/>
-
 <details>
-<summary><b>Hardware & Intelligent Systems</b></summary>
+<summary><b>◆ Hardware & Intelligent Systems</b></summary>
 
 <br/>
 
-- Hardware–Software Integration
-- Embedded Systems
-- Microcontrollers
-- Sensor Interfacing
-- Internet of Things
-- Intelligent Automation
-- Engineering Prototyping
+Hardware–Software Integration · Embedded Systems · Microcontrollers · Sensor Interfacing · IoT · Intelligent Automation · Engineering Prototyping
 
 </details>
 
-<br/>
-
 <details>
-<summary><b>Software & Application Development</b></summary>
+<summary><b>◆ Software & Application Development</b></summary>
 
 <br/>
 
-- Web Application Development
-- Backend Engineering
-- API Integration
-- Database Management
-- Data Structures and Algorithms
-- System Design
-- Software Deployment
+Web Application Development · Backend Engineering · API Integration · Database Management · Data Structures & Algorithms · System Design · Software Deployment
 
 </details>
 
-<br/>
-
 <details>
-<summary><b>Innovation & Research Interests</b></summary>
+<summary><b>◆ Innovation & Research</b></summary>
 
 <br/>
 
-- AI for Healthcare
-- AI for Agriculture
-- Digital Trust and Security
-- Intelligent Engineering Solutions
-- Emerging Technologies
-- Hackathons and Innovation Challenges
-- Interdisciplinary Engineering
+AI for Healthcare · AI for Agriculture · Digital Trust & Security · Intelligent Engineering Solutions · Emerging Technologies · Hackathons & Innovation Challenges · Interdisciplinary Engineering
 
 </details>
 
 ---
 
-<!-- ==================== ENGINEERING WORKFLOW ==================== -->
-
-## From Idea to Impact
+## `// workflow`
 
 <div align="center">
 
@@ -249,35 +191,32 @@ Technology for Social Impact
 </tr>
 </table>
 
-*Continuous learning. Iterative development. Meaningful innovation.*
+<i>Continuous learning. Iterative development. Meaningful innovation.</i>
 
 </div>
 
 ---
 
-<!-- ==================== GITHUB ANALYTICS ==================== -->
-
-## GitHub Analytics
+## `// stats`
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=devs27&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=14B8A6&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devs27&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9" alt="Most used languages"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=devs27&show_icons=true&hide_border=true&bg_color=111111&title_color=C08457&icon_color=C08457&text_color=E6E6E6&rank_icon=github"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devs27&layout=compact&hide_border=true&bg_color=111111&title_color=C08457&text_color=E6E6E6"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=devs27&theme=dark&hide_border=true&background=0D1117&ring=14B8A6&fire=22D3EE&currStreakLabel=22D3EE" alt="Contribution streak"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=devs27&theme=dark&hide_border=true&background=111111&ring=C08457&fire=C08457&currStreakLabel=C08457"/>
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation"/>
 
 </div>
 
-<p>
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</p>
 ---
-<!-- ==================== CURRENT FOCUS ==================== -->
 
-## Currently Exploring
+## `// currently_exploring`
 
 <div align="center">
 
@@ -290,27 +229,17 @@ Technology for Social Impact
 
 ---
 
-<!-- ==================== CONTACT ==================== -->
-
-## Let's Connect
+## `// connect`
 
 <div align="center">
 
-I am open to collaborating on innovative engineering projects, hackathons and meaningful technology-driven solutions.
+I'm open to engineering collaborations, hackathons and technology-driven projects that solve real problems.
 
 <br/>
 
-<a href="https://www.linkedin.com/in/deva-dharshini-p/">
-<img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:ppdevadharshini@gmail.com">
-<img src="https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/devs27">
-<img src="https://img.shields.io/badge/Explore_My_Work-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://www.linkedin.com/in/deva-dharshini-p/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=C08457&labelColor=111111&color=C08457"/></a>
+<a href="mailto:ppdevadharshini@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-111111?style=for-the-badge&logo=gmail&logoColor=C08457&labelColor=111111&color=C08457"/></a>
+<a href="https://github.com/devs27"><img src="https://img.shields.io/badge/Explore_My_Work-111111?style=for-the-badge&logo=github&logoColor=C08457&labelColor=111111&color=C08457"/></a>
 
 <br/><br/>
 
@@ -318,6 +247,6 @@ I am open to collaborating on innovative engineering projects, hackathons and me
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0F766E,100:22D3EE&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0E0E0E,100:0E0E0E&height=120&section=footer"/>
 
 </div>
